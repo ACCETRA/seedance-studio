@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Seedance Studio</title>
+  <desc id="desc">A private desktop workspace for AI video generation.</desc>
+  <rect width="1200" height="360" rx="30" fill="#111113"/>
+  <rect x="64" y="58" width="94" height="26" rx="13" fill="#0071E3"/>
+  <text x="111" y="76" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.5">DESKTOP</text>
+
+  <circle cx="118" cy="149" r="42" fill="#FFFFFF"/>
+  <path d="M109 127c0-6 7-10 12-7l34 21c6 4 6 11 0 15l-34 21c-5 3-12-1-12-7v-43Z" fill="#111113"/>
+  <circle cx="91" cy="149" r="8" fill="#0071E3"/>
+
+  <text x="185" y="157" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2">Seedance Studio</text>
+  <text x="66" y="229" fill="#B7B7BF" font-family="Segoe UI, Arial, sans-serif" font-size="21">A private desktop workspace for AI video generation.</text>
+
+  <rect x="66" y="273" width="142" height="38" rx="19" fill="#242428"/>
+  <circle cx="87" cy="292" r="5" fill="#34C759"/>
+  <text x="101" y="298" fill="#EAEAED" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">LOCAL FIRST</text>
+
+  <rect x="224" y="273" width="156" height="38" rx="19" fill="#242428"/>
+  <rect x="245" y="286" width="11" height="11" rx="2" fill="#0071E3"/>
+  <text x="268" y="298" fill="#EAEAED" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">MULTI-PROVIDER</text>
+
+  <rect x="886" y="54" width="248" height="252" rx="22" fill="#1C1C1F" stroke="#37373C" stroke-width="2"/>
+  <rect x="914" y="82" width="192" height="18" rx="9" fill="#333338"/>
+  <rect x="914" y="122" width="192" height="104" rx="14" fill="#242428"/>
+  <rect x="934" y="144" width="108" height="10" rx="5" fill="#6C6C73"/>
+  <rect x="934" y="166" width="146" height="10" rx="5" fill="#49494F"/>
+  <rect x="934" y="188" width="126" height="10" rx="5" fill="#49494F"/>
+  <rect x="914" y="246" width="192" height="34" rx="10" fill="#0071E3"/>
+  <circle cx="938" cy="263" r="6" fill="#FFFFFF"/>
+  <text x="956" y="268" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">GENERATE VIDEO</text>
+</svg>

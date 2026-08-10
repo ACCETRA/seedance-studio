@@ -1,0 +1,77 @@
+{
+  "name": "seedance-studio",
+  "version": "1.0.0",
+  "description": "A focused desktop studio for AI video generation.",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "electron desktop/main.cjs",
+    "dev:web": "next dev -p 3000",
+    "build": "next build",
+    "build:server": "next build && node desktop/prepare-server.cjs",
+    "build:icon": "node desktop/build-icon.cjs",
+    "dist": "npm run build:icon && npm run build:server && electron-builder --win nsis portable",
+    "dist:dir": "npm run build:icon && npm run build:server && electron-builder --win dir",
+    "start": "next start -p 3000",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "next": "^16.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "concurrently": "^10.0.4",
+    "electron": "^43.3.0",
+    "electron-builder": "^26.15.3",
+    "typescript": "^5.7.3",
+    "wait-on": "^9.1.0"
+  },
+  "build": {
+    "appId": "studio.seedance.desktop",
+    "productName": "Seedance Studio",
+    "artifactName": "Seedance-Studio-${version}-${arch}.${ext}",
+    "asar": true,
+    "files": [
+      "desktop/main.cjs",
+      "desktop/preload.cjs",
+      "package.json",
+      "build/icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": ".next/standalone",
+        "to": "app-server",
+        "filter": ["**/*"]
+      }
+    ],
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Seedance Studio",
+      "deleteAppDataOnUninstall": false
+    },
+    "portable": {
+      "artifactName": "Seedance-Studio-${version}-${arch}-Portable.${ext}"
+    }
+  }
+}
