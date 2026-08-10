@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme-banner.svg" alt="Seedance Studio — a private desktop workspace for AI video generation" width="100%" />
+  <img src="docs/readme-banner.svg" alt="Seedance Studio: a private desktop workspace for AI video generation" width="100%" />
 </p>
 <p align="center">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-111113?style=flat-square&logo=windows11&logoColor=white" />
@@ -12,6 +12,16 @@
 <p align="center">
   A focused Windows application for creating AI video with Seedance models.<br />
   Bring your own provider, keep your files local, and work from one clean desktop interface.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ACCETRA/Higgsfield-studio/releases/latest/download/Seedance-Studio-1.0.0-x64.exe">
+    <img src="https://img.shields.io/badge/Download_for_Windows-0071E3?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Download Seedance Studio for Windows" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Windows 10 or 11, 64-bit</sub>
 </p>
 
 ---
@@ -32,11 +42,11 @@ the locally saved result.
 
 ## What you can create
 
-- **Text to video** — build an original shot from a written direction.
-- **Image to video** — animate a starting frame and optionally control the ending frame.
-- **Reference to video** — guide identity, setting, movement, style, or sound with mixed references.
-- **Native audio** — use synchronized dialogue, ambience, and effects on models that support it.
-- **Repeatable renders** — reuse prompts and seeds directly from generation history.
+- **Text to video:** Build an original shot from a written direction.
+- **Image to video:** Animate a starting frame and optionally control the ending frame.
+- **Reference to video:** Guide identity, setting, movement, style, or sound with mixed references.
+- **Native audio:** Use synchronized dialogue, ambience, and effects on models that support it.
+- **Repeatable renders:** Reuse prompts and seeds directly from generation history.
 
 ## Provider connections
 

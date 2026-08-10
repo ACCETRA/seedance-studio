@@ -157,7 +157,7 @@ export function Generator({
               title={
                 config.configured.includes(p)
                   ? PROVIDER_LABELS[p]
-                  : `${PROVIDER_LABELS[p]} — no API key configured`
+                  : `${PROVIDER_LABELS[p]}: no API key configured`
               }
             >
               {PROVIDER_LABELS[p]}

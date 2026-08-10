@@ -183,7 +183,7 @@ export function DocsPanel({ config }: { config: ClientConfig }) {
         <h3>How this app handles your files</h3>
         <p>
           Reference images, videos and audio never need a public URL. They are read in the browser,
-          encoded as base64 data URIs, and passed straight through to the provider — all three
+          encoded as base64 data URIs, and passed straight through to the provider; all three
           accept that format. A copy of every reference is written to{" "}
           <code>output/&lt;job-id&gt;/refs/</code> and finished videos to{" "}
           <code>output/&lt;job-id&gt;/video.mp4</code>, with metadata in{" "}

@@ -15,7 +15,7 @@ export function PromptLibrary({
       <p className="doc-lede">
         Terms Seedance was trained to recognise. Click any of them to append to your prompt, or load
         a full worked example. A good Seedance prompt names the subject, one camera move, the lens,
-        the light, and the grade — roughly in that order.
+        the light, and the grade, roughly in that order.
       </p>
 
       <h3
