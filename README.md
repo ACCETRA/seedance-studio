@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ACCETRA/Higgsfield-studio/releases/latest/download/Seedance-Studio-1.0.0-x64.exe">
+  <a href="https://github.com/ACCETRA/seedance-studio/releases/latest/download/Seedance-Studio-1.0.0-x64.exe">
     <img src="https://img.shields.io/badge/Download_for_Windows-0071E3?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Download Seedance Studio for Windows" />
   </a>
 </p>
